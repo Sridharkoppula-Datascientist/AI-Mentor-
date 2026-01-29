@@ -8,7 +8,8 @@ from dotenv import load_dotenv
 
 # --- 1. Configuration & Setup ---
 load_dotenv()
-os.environ["GOOGLE_API_KEY"] = os.getenv("gemini")
+# os.environ["GOOGLE_API_KEY"] = os.getenv("gemini")
+# if you are using the file in local machine uncomment the above key command 
 
 st.set_page_config(page_title="My Personal AI Mentor", layout="wide", page_icon="🎓")
 
@@ -241,4 +242,5 @@ else:
         with col2:
             if st.button("▶️ Continue Session"):
                 status["ended"] = False
+
                 st.rerun()
